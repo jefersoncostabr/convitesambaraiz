@@ -23,7 +23,7 @@ ZOUKNOPARQUECONVITE
         >icos
         >mideas
         >sass
-        >script
+        >js
     index.html
 
 

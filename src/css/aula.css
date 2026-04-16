@@ -1,0 +1,53 @@
+.containerAula {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 20px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            backdrop-filter: blur(5px);
+        }
+        
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%; /* 16:9 */
+            height: 0;
+            overflow: hidden;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        .conteudo-texto {
+            color: #fff;
+            font-family: sans-serif;
+            line-height: 1.6;
+        }
+
+        .conteudo-texto p {
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+        }
+
+        .conteudo-texto ul {
+            margin-bottom: 30px;
+            padding-left: 20px;
+        }
+
+        .conteudo-texto li {
+            margin-bottom: 5px;
+        }
+
+        .navegacao {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 30px;
+        }

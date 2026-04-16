@@ -3,9 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Zouk No Parque</title>
+    <title>Projeto Samba Raiz</title>
 
-    <link rel="shortcut icon" href="src/icos/favicon.ico" type="image/x-icon">
+    <link rel="shortcut icon" href="src/icos/favicon-512x512.png" type="image/x-icon">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css" integrity="sha512-xh6O/CkQoPOWDdYTDqeRdPCVd1SpvCA9XXcUnZS2FmJNp1coAFzvtCN9BmamE+4aHK8yyUHUSCcJHgXloTyT2A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link rel="stylesheet" href="./src/css/botaoPadrao.css">
     <link rel="stylesheet" href="./src/css/header/header.css">
@@ -21,60 +21,69 @@
 
     <div class="containerHeader">
     
-        <h1>Zouk no Parque</h1>
+        <h1>Projeto Samba Raiz</h1>
 
-        <p class="convite">Dança livre, ar puro e conexão. De zoukeiro para zoukeiro: é só chegar!</p>
+        <p class="convite">Este projeto foi criado para reunir professores e apaixonados pelo samba que desejam aprofundar seus conhecimentos, trocar experiências e fortalecer a cultura do nosso samba de raiz.</p>
 
-        <div class='containerImagens' id="containerImagens">
-            <img src="./src/mideas/imgGalera.jpeg" alt="">
-            <img src="./src/mideas/img6.JPG" alt="">
-            <img src="./src/mideas/meioDaAula.jpeg" alt="">
-            <img src="./src/mideas/galeraZPAntigo.jpeg" alt="">
-            <img src="./src/mideas/img7.JPG" alt="">
-            <img src="./src/mideas/img3.JPG" alt="">
+        <div class="carrosselWrapper" id="carrosselWrapper" tabindex="0">
+            <button class="carrosselBtn" type="button" onclick="moverCarrossel(-1)" aria-label="Imagem anterior">&#10094;</button>
+
+            <div class="containerImagens" id="containerImagens">
+                <img src="./src/img/cartazsambaraizprincipal.jpeg" alt="Cartaz principal do Samba Raiz">
+                <img src="./src/img/fotogeral1.jpeg" alt="Foto geral do projeto Samba Raiz">
+                <img src="./src/img/cartazbailesambaraiz.jpeg" alt="Cartaz do baile Samba Raiz">
+                <img src="./src/img/foto monique.jpeg" alt="Foto da Monique">
+            </div>
+
+            <button class="carrosselBtn" type="button" onclick="moverCarrossel(1)" aria-label="Próxima imagem">&#10095;</button>
         </div>
+
+        <p class="convite">O presente projeto tem como objetivo a formação em dança com foco no samba, valorizando suas origens, raízes culturais e possibilidades contemporâneas de ressignificação. A proposta busca não apenas o ensino técnico, mas também a compreensão cultural e histórica da linguagem.
+
+O projeto conta com incentivo do PNAB (Política Nacional Aldir Blanc), fortalecendo ações de democratização do acesso à cultura e valorização das expressões populares brasileiras.</p>
+
 
         <!-- Video de convite da equipe ou abertura-->
-        <script src="./src/script/errosDeCarregamento.js"></script>        
-        <iframe class="videoAbertura" onerror="iframeErro('videoAbertura')" id="videoAbertura" width="560" height="315" src="https://www.youtube.com/embed/9jvD0nBwzgw?si=itNytzQGHPawrU5_" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <video class="videoAbertura" id="videoAbertura" width="560" height="315" controls preload="metadata" playsinline>
+            <source src="./src/mideas/Samba_raiz_trailer.mp4" type="video/mp4">
+            Seu navegador não suporta a reprodução de vídeo.
+        </video>
+
+
     </div>
 
+    <!-- // parte do local dos encontros -->
     <div class="containerInformacoes">
-        <h2 class="informacoesTitulo">Informações:</h2>
-        <img class="ultimoCartaz" id="ultimoCartaz" src="./src/mideas/ultimoCartaz.jpeg" alt="" srcset="">
-        <p>Dia 08/06 às 17h</p>
-        <p>Parque do Sabiá - Quiosque multiuso</p>
+        <img class="cartazes" src="./src/img/cartazsambaraizprincipal.jpeg" alt="Cartaz principal do Samba Raiz">
+        <h2 class="informacoesTitulo">Local dos encontros:</h2>
+            <p>Estúdio Moviart, Av Indaiá, 799 - Planalto, Uberlândia - MG</p>
         <p class="alerta">*Em caso de não carregamento atualize a página.</p>
 
-        <iframe loading="lazy" onerror="iframeErro('iframemaps')" class="iframeMaps" id="iframeMaps" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3774.441299581076!2d-48.241826124976754!3d-18.911851182259213!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94a44f146fff876b%3A0x1800852b327ec7d4!2sQuiosque%20Multiuso%20-%20Parque%20do%20Sabi%C3%A1!5e0!3m2!1sen!2sbr!4v1704998417115!5m2!1sen!2sbr" width="600" height="450" style="border:0;" allowfullscreen=""  referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <iframe loading="lazy" onerror="iframeErro('iframeMapsEncontros')" class="iframeMaps" id="iframeMapsEncontros" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3773.884320211631!2d-48.314677523823505!3d-18.93651380814443!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94a444845095404b%3A0xd76240cb99d04008!2sAv.%20Indai%C3%A1%2C%20799%20-%20Planalto%2C%20Uberl%C3%A2ndia%20-%20MG%2C%2038413-111!5e0!3m2!1spt-BR!2sbr!4v1776294472344!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen=""  referrerpolicy="no-referrer-when-downgrade"></iframe>
         
         <div style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;">
-            <button class="btnPadrao1" onclick="abrirGoogleMaps()">Abrir no maps</button>
-            <button class="btnPadrao1" onclick="recarregarMapa()">Recarregar Mapa</button>
+            <button class="btnPadrao1" onclick="abrirGoogleMaps('Estúdio Moviart, Av. Indaiá, 799 - Planalto, Uberlândia - MG')">Abrir no maps</button>
+            <button class="btnPadrao1" onclick="recarregarMapa('iframeMapsEncontros')">Recarregar Mapa</button>
         </div>
-        <script>
-            function recarregarMapa() {
-                const iframe = document.getElementById('iframeMaps');
-                iframe.src = iframe.src; // Força o recarregamento apenas do iframe
-            }
-
-            function abrirGoogleMaps() {
-                let enderecoDestino = "Quiosque Multiuso - Parque do Sabiá"; // Altere para o endereço desejado
-                let enderecoDestinoEncoded = encodeURIComponent(enderecoDestino);
-                
-                let url = `https://www.google.com/maps/dir/?api=1&destination=${enderecoDestinoEncoded}`;
-                
-                window.open(url, "_blank"); // Abre em uma nova aba
-            }
-        </script>
     </div>
 
-    <div class="containerGrupoWhats">
-        <i id="whatsapp" class="fa-brands fa-whatsapp btnPadrao1" onclick="window.open('https://chat.whatsapp.com/DtY7tycAFax2BgYp5ThrWi')"></i>
-        <p class="pGrupoW">Clique e participe do grupo</p>
+    <!-- // parte do baile -->
+    <div class="containerInformacoes">
+        <img class="cartazes" id="" src="./src/img/cartazbailesambaraiz.jpeg" alt="Cartaz do evento">
+        <h2 class="informacoesTitulo">Local do BAILE:</h2>
+            <p>Salão Festeira de Minas: R.Ya Nasso, 40 - Planalto, Uberlândia - MG</p>
+        <p class="alerta">*Em caso de não carregamento atualize a página.</p>
+
+        <iframe loading="lazy" onerror="iframeErro('iframeMapsBaile')" class="iframeMaps" id="iframeMapsBaile" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3773.885771008675!2d-48.30940282382356!3d-18.936449608142357!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94a44519dd5a71b5%3A0xfaf8b22d922ca308!2sFesteira%20de%20Minas!5e0!3m2!1spt-BR!2sbr!4v1776299916410!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen=""  referrerpolicy="no-referrer-when-downgrade"></iframe>
+        
+        <div style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;">
+            <button class="btnPadrao1" onclick="abrirGoogleMaps('Salão Festeira de Minas, R.Ya Nasso, 40 - Planalto, Uberlândia - MG')">Abrir no maps</button>
+            <button class="btnPadrao1" onclick="recarregarMapa('iframeMapsBaile')">Recarregar Mapa</button>
+        </div>
     </div>
-    
-    <div class="containerVideos">
+
+
+    <!-- <div class="containerVideos">
         <h3>Bons momentos com gente foda </h3>
         <div class="containerVid_Ilustrativos">
             <iframe class="iframeVideoIlustrativo" loading="lazy" preload="none" onerror="iframeErro('videoIlustrativo1')" id="videoIlustrativo1" width="560" height="315" src="https://www.youtube.com/embed/-5qrWJcjWYY?si=0F45Tyy4YbeSAG4L" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
@@ -84,7 +93,7 @@
             <iframe class="iframeVideoIlustrativo" loading="lazy" preload="none" onerror="iframeErro('videoIlustrativo3')" id="videoIlustrativo3" width="560" height="315" src="https://www.youtube.com/embed/TOGXAZLo2yM?si=ae2kMDYvrJ03C4jq" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
             <iframe class="iframeVideoIlustrativo" loading="lazy" preload="none" onerror="iframeErro('videoIlustrativo4')" id="videoIlustrativo4" width="560" height="315" src="https://www.youtube.com/embed/W2CCnz71gLQ?si=PUIYqf5xgWS_g8cD" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
         </div>
-    </div>
+    </div> -->
 
     <div class="contato">
         <h2>Organização:</h2> 
@@ -92,67 +101,184 @@
         <div class="containerCards">
             <div class="cartao-Estica">
                 <div class="limiteImg">
-                    <img class="imgCard imgCardJef" src="./src/img/jefImg.jpeg" alt=""/>
+                    <img class="imgCard imgCardJef" src="./src/img/monique.jpg" alt=""/>
                 </div>
 
                 <div>
-                    <h2 class="h2Card">Jeferson</h2>
+                    <h2 class="h2Card">Monique Vieira</h2>
                     
-                    <a target="_blank" href="https://www.instagram.com/jefcostadanca/?hl=pt-br">
+                    <a target="_blank" href="https://www.instagram.com/moniquevieirademorais/?hl=pt-br">
                         <!-- <button class="btnCard btnInstagram">Instagram</button> -->
                         <i class="fa-brands fa-instagram btnInstagram"></i>
                     </a>
-                    <a target="_blank" href="https://wa.me//5534992359293?text=Opa%20blz?%20Gostaria%20de%20saber%20mais%20sobre%20o%20Zouk%20no%20parque.">
+                <a target="_blank" href="https://wa.me/553492381047?text=Ol%C3%A1.%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20o%20evento.">
                         <!-- <button class="btnCard btnWhatsapp">whatsapp</button> -->
                         <i class="fa-brands fa-whatsapp btnWhatsapp"></i>
                     </a>
                 </div>
             </div>
+
             <div class="cartao-Estica">
                 <div class="limiteImg">
-                    <img class="imgCard imgCardMau" src="./src/img/mauricioImg.png" alt=""/>
+                    <img class="imgCard imgCardMau" src="./src/img/barbara.jpg" alt=""/>
                 </div>
 
                 <div>
-                    <h2 class="h2Card">Maurício</h2>
+                    <h2 class="h2Card">Barbara</h2>
 
-                    <a target="_blank" href="https://www.instagram.com/mauriciojonasdematos/?hl=pt-br">
+                    <a target="_blank" href="https://www.instagram.com/babifsouza/?hl=pt-br">
                         <!-- <button class="btnCard btnInstagram">instagram</button> -->
                         <i class="fa-brands fa-instagram btnInstagram"></i>
                     </a>
-                    <a target="_blank" href="https://wa.me//5534988674620?text=Opa%20blz?%20Gostaria%20de%20saber%20mais%20sobre%20o%20Zouk%20no%20parque.">
+                    <a target="_blank" href="https://wa.me/553491335674?text=Ol%C3%A1.%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20o%20evento.">
                         <!-- <button class="btnCard btnWhatsapp">whatsapp</button> -->
                         <i class="fa-brands fa-whatsapp btnWhatsapp"></i>
                     </a>
                 </div>
             </div>
+
             <div class="cartao-Estica">
                 <div class="limiteImg">
-                    <img
-                        class="imgCard"
-                        src="./src/img/evertonImg.png"
-                        alt=""
-                    />
+                    <img class="imgCard imgCardMau" src="./src/img/moviart.jpg" alt=""/>
                 </div>
 
                 <div>
-                    <h2 class="h2Card">Everton</h2>
-                    <a target="_blank" href="https://www.instagram.com/evertonrochalira/?hl=pt-br">
+                    <h2 class="h2Card">Moviart</h2>
+
+                    <a target="_blank" href="https://www.instagram.com/studiomoviart/?hl=pt-br">
                         <!-- <button class="btnCard btnInstagram">instagram</button> -->
                         <i class="fa-brands fa-instagram btnInstagram"></i>
                     </a>
-                    <a target="_blank" href="https://wa.me//5534991851738?text=Opa%20blz?%20Gostaria%20de%20saber%20mais%20sobre%20o%20Zouk%20no%20parque.">
+                    <a target="_blank" href="https://wa.me/553492381047?text=Ol%C3%A1.%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20o%20evento.">
                         <!-- <button class="btnCard btnWhatsapp">whatsapp</button> -->
                         <i class="fa-brands fa-whatsapp btnWhatsapp"></i>
                     </a>
                 </div>
             </div>
+           
         </div>
 
     </div>
 
+    <div style="text-align: center; padding: 40px 0 20px 0; font-family: sans-serif;">
+        <a target="_blank" href="https://wa.me/5534992359293?text=Ol%C3%A1%20Jeferson%2C%20vi%20seu%20trabalho%20no%20site%20Samba%20Raiz." style="color: #000000; text-decoration: none; font-size: 0.9rem; opacity: 0.7; transition: opacity 0.3s;">
+            Por Jeferson costa.
+        </a>
+    </div>
+
+    <div class="modalImagem" id="modalImagem" aria-hidden="true" onclick="fecharModalImagem()">
+        <button class="modalImagemFechar" type="button" aria-label="Fechar imagem" onclick="fecharModalImagem(event)">&times;</button>
+        <img class="modalImagemConteudo" id="modalImagemConteudo" src="" alt="Imagem ampliada" onclick="event.stopPropagation()">
+    </div>
+
 </body>
+<script src="./src/js/errosDeCarregamento.js"></script>
+<script>
+    function recarregarMapa(idElemento) {
+        const iframe = document.getElementById(idElemento);
+        if (iframe) {
+            iframe.src = iframe.src;
+        }
+    }
+
+    function abrirGoogleMaps(endereco) {
+        const url = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(endereco)}`;
+        window.open(url, "_blank");
+    }
+
+    function moverCarrossel(direcao) {
+        const container = document.getElementById('containerImagens');
+
+        if (container) {
+            const distancia = container.clientWidth * 0.9;
+            const chegouAoFim = container.scrollLeft + container.clientWidth >= container.scrollWidth - 5;
+
+            if (direcao > 0 && chegouAoFim) {
+                container.scrollTo({ left: 0, behavior: 'smooth' });
+                return;
+            }
+
+            container.scrollBy({
+                left: direcao * distancia,
+                behavior: 'smooth'
+            });
+        }
+    }
+
+    let carrosselIntervalo;
+    let modalAberto = false;
+
+    function iniciarCarrosselAutomatico() {
+        pararCarrosselAutomatico();
+
+        if (modalAberto) {
+            return;
+        }
+
+        carrosselIntervalo = setInterval(() => moverCarrossel(1), 3000);
+    }
+
+    function pararCarrosselAutomatico() {
+        clearInterval(carrosselIntervalo);
+    }
+
+    function abrirModalImagem(src, alt) {
+        const modal = document.getElementById('modalImagem');
+        const modalConteudo = document.getElementById('modalImagemConteudo');
+
+        if (modal && modalConteudo) {
+            modalConteudo.src = src;
+            modalConteudo.alt = alt || 'Imagem ampliada';
+            modal.classList.add('aberta');
+            modal.setAttribute('aria-hidden', 'false');
+            document.body.style.overflow = 'hidden';
+            modalAberto = true;
+            pararCarrosselAutomatico();
+        }
+    }
+
+    function fecharModalImagem(event) {
+        if (event) {
+            event.stopPropagation();
+        }
+
+        const modal = document.getElementById('modalImagem');
+        const modalConteudo = document.getElementById('modalImagemConteudo');
+
+        if (modal && modalConteudo) {
+            modal.classList.remove('aberta');
+            modal.setAttribute('aria-hidden', 'true');
+            modalConteudo.src = '';
+            document.body.style.overflow = '';
+            modalAberto = false;
+            iniciarCarrosselAutomatico();
+        }
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+        const wrapper = document.getElementById('carrosselWrapper');
+        const imagens = document.querySelectorAll('.containerImagens img, .cartazes');
+
+        imagens.forEach((imagem) => {
+            imagem.addEventListener('click', () => abrirModalImagem(imagem.src, imagem.alt));
+        });
+
+        document.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape' && modalAberto) {
+                fecharModalImagem();
+            }
+        });
+
+        if (wrapper) {
+            wrapper.addEventListener('mouseenter', pararCarrosselAutomatico);
+            wrapper.addEventListener('mouseleave', iniciarCarrosselAutomatico);
+            wrapper.addEventListener('focusin', pararCarrosselAutomatico);
+            wrapper.addEventListener('focusout', iniciarCarrosselAutomatico);
+
+            iniciarCarrosselAutomatico();
+        }
+    });
+</script>
 <!-- <script src="./src/script/script.js"></script> -->
- <script type="module" src="./src/script/scroll/logicaScroll.js"></script>
-<script src="./src/script/erroDeCarregamento.js"></script>
+<!-- <script type="module" src="./src/js/scroll/logicaScroll.js"></script> -->
 </html>

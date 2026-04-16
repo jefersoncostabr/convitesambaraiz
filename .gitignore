@@ -1,2 +1,9 @@
 node_modules/
-token.txt
+.sass-cache/
+.parcel-cache/
+dist/
+build/
+*.log
+.DS_Store
+Thumbs.db
+src/mideas/Samba_raiz_trailer.mp4

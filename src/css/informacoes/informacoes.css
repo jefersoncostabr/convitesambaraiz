@@ -6,15 +6,29 @@ h3 {
     font-size: 11px;
 }
 
+.cartazes,
+.ultimoCartaz {
+    width: 100%;
+    max-width: 560px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    border-radius: 12px;
+}
+
 @media (max-width: 393px) {
     .containerInformacoes {
         gap: 15px;
         width: 100%;
     }
+
+    .cartazes,
     .ultimoCartaz {
-        width: 100vw;
+        width: 100%;
+        max-width: 560px;
         height: auto;
     }
+
     .iframeMaps {
         width: 100vw;
         max-width: 100vw;
@@ -27,10 +41,14 @@ h3 {
         gap: 15px;
         width: 100%;
     }
+
+    .cartazes,
     .ultimoCartaz {
-        width: 100vw;
+        width: 100%;
+        max-width: 560px;
         height: auto;
     }
+
     .iframeMaps {
         width: 100vw;
         max-width: 100vw;
@@ -43,10 +61,14 @@ h3 {
         gap: 15px;
         width: 100%;
     }
+
+    .cartazes,
     .ultimoCartaz {
-        width: 100vw;
+        width: 100%;
+        max-width: 560px;
         height: auto;
     }
+
     .iframeMaps {
         width: 100vw;
         max-width: 100vw;
@@ -55,22 +77,24 @@ h3 {
 }
 
 @media (min-width: 769px) {
+    .cartazes,
     .ultimoCartaz {
-        width: 70vw;
+        width: 100%;
+        max-width: 560px;
         height: auto;
-      }
-      
+    }
+
     .containerInformacoes {
         gap: 15px;
         width: 100%;
     }
-    
+
     .iframeMaps {
         width: 95vw;
         max-width: 100vw;
         height: 450px;
     }
-    
+
     .containerInformacoes p {
         width: 100%;
         text-align: center;

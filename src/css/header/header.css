@@ -3,66 +3,168 @@ h1 {
 }
 
 .containerHeader {
-    margin-bottom: 50px; 
-} 
+    margin-bottom: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
 
-.convite, .containerImagens, .videoAbertura {
+.convite,
+.videoAbertura {
     margin: 40px;
+}
+
+.carrosselWrapper {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin: 40px 0;
+}
+
+.containerImagens {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    width: 100%;
+    max-width: 560px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    flex-wrap: nowrap;
+    padding: 0;
+    border-radius: 12px;
+    scrollbar-width: none;
+}
+
+.containerImagens::-webkit-scrollbar {
+    display: none;
+}
+
+.containerImagens img {
+    flex: 0 0 100%;
+    width: 100%;
+    max-width: 560px;
+    height: auto;
+    max-height: 360px;
+    object-fit: cover;
+    scroll-snap-align: center;
+    border-radius: 12px;
+    cursor: zoom-in;
+}
+
+.cartazes {
+    cursor: zoom-in;
+}
+
+.modalImagem {
+    position: fixed;
+    inset: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.85);
+    z-index: 9999;
+}
+
+.modalImagem.aberta {
+    display: flex;
+}
+
+.modalImagemConteudo {
+    max-width: 95vw;
+    max-height: 90vh;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+.modalImagemFechar {
+    position: absolute;
+    top: 18px;
+    right: 18px;
+    border: none;
+    background: rgba(255, 255, 255, 0.92);
+    color: #290d0a;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    font-size: 1.6rem;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.carrosselBtn {
+    border: none;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.9);
+    color: #290d0a;
+    font-size: 1.4rem;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
 }
 
 .pConvite {
     margin: 60px;
 }
 
-.containerHeader{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-}
-
 @media (max-width: 393px) {
+    .carrosselWrapper {
+        gap: 8px;
+        padding: 0 8px;
+    }
+
     .containerImagens {
-        display: 'flex';
-        overflow-x: auto;
-        width: 100%; /* ou uma largura fixa, como 800px */
-        white-space: nowrap; /* para evitar que as imagens quebrem linha */
+        max-width: calc(100vw - 70px);
+    }
+
+    .carrosselBtn {
+        width: 36px;
+        height: 36px;
     }
 
     .videoAbertura {
         width: 100%;
+        max-width: 560px;
     }
 }
 
 @media (min-width: 394px) and (max-width: 618px) {
+    .carrosselWrapper {
+        gap: 10px;
+        padding: 0 10px;
+    }
+
     .containerImagens {
-        display: 'flex';
-        overflow-x: auto;
-        width: 100%; /* ou uma largura fixa, como 800px */
-        white-space: nowrap; /* para evitar que as imagens quebrem linha */
+        max-width: calc(100vw - 80px);
     }
 
     .videoAbertura {
         width: 100%;
+        max-width: 560px;
     }
 }
 
 @media (min-width: 619px) and (max-width: 768px) {
+    .carrosselWrapper {
+        padding: 0 10px;
+    }
+
     .containerImagens {
-        display: 'flex';
-        overflow-x: auto;
-        width: 100%; /* ou uma largura fixa, como 800px */
-        white-space: nowrap; /* para evitar que as imagens quebrem linha */
+        max-width: 560px;
     }
 }
 
-@media (min-width: 769px) {       
-    
+@media (min-width: 769px) {
     .containerImagens {
-        display: 'flex';
-        overflow-x: auto;
-        width: 100%; /* ou uma largura fixa, como 800px */
-        white-space: nowrap; /* para evitar que as imagens quebrem linha */
+        max-width: 560px;
     }
-  
 }
