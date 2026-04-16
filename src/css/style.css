@@ -33,6 +33,23 @@ a {
     text-decoration: none;
 }
 
+.videoAberturaWrapper {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin: 1rem 0 2rem;
+}
+
+.videoAbertura {
+    width: min(560px, 92vw);
+    aspect-ratio: 16 / 9;
+    min-height: 315px;
+    border: 0;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+    background-color: #000;
+}
+
 /* Estilos de Texto do Header */
 h1 {
     font-family: sans-serif;
@@ -109,6 +126,10 @@ h1 {
 }
 
 @media (max-width: 393px) {
+    .videoAbertura {
+        width: 95vw;
+        min-height: 220px;
+    }
 }
 
 @media (min-width: 394px) and (max-width: 618px) {
